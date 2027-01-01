@@ -1,0 +1,6 @@
+{
+  "name": "Sterling Care & Cleaning Services",
+  "description": "Professional residential, commercial, post-construction, carpet, fumigation, sanitation, and outdoor cleaning services based in Makerere Kikoni, Kampala, serving all of Uganda.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,108 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+
+  --color-canvas: #f5f6f7;
+  --color-surface: #ffffff;
+  --color-surface-muted: #eceef0;
+  --color-line: #e2e5e9;
+  --color-charcoal: #1a1d21;
+  --color-charcoal-deep: #14171a;
+  --color-slate-copy: #3f464e;
+  --color-slate-muted: #68707a;
+  --color-maroon: #6e1f2e;
+  --color-maroon-hover: #561622;
+  --color-maroon-soft: #f5eced;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--color-canvas);
+    color: var(--color-charcoal);
+  }
+
+  button:focus-visible,
+  a:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible {
+    outline: 2px solid #6e1f2e;
+    outline-offset: 2px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+/* Signature Hero Canvas — luminous silver-grey & delicate maroon blush */
+.hero-sterling-canvas {
+  background:
+    radial-gradient(ellipse 68% 82% at 6% 0%, rgba(110, 31, 46, 0.24) 0%, rgba(186, 173, 178, 0.22) 34%, rgba(235, 237, 240, 0) 70%),
+    linear-gradient(120deg, #cfd3d9 0%, #e1e3e8 36%, #f2f3f5 66%, #f5f6f7 100%);
+}
+
+.hero-sterling-fade {
+  background: linear-gradient(
+    90deg,
+    rgba(222, 224, 229, 0.98) 0%,
+    rgba(232, 234, 238, 0.92) 24%,
+    rgba(241, 242, 244, 0.68) 44%,
+    rgba(248, 249, 250, 0.16) 62%,
+    rgba(255, 255, 255, 0) 76%
+  );
+}
+
+.hero-sterling-top-glow {
+  background: radial-gradient(
+    ellipse 62% 72% at 0% 0%,
+    rgba(110, 31, 46, 0.22) 0%,
+    rgba(155, 118, 127, 0.14) 36%,
+    rgba(255, 255, 255, 0) 72%
+  );
+}
+
+/* Melts hero seamlessly downward into the next section with ZERO cut line */
+.hero-sterling-bottom-fade {
+  background: linear-gradient(
+    180deg,
+    rgba(245, 246, 247, 0) 0%,
+    rgba(245, 246, 247, 0) 58%,
+    rgba(241, 242, 245, 0.58) 80%,
+    rgba(237, 238, 241, 1) 100%
+  );
+}
+
+/* Continuous one-sheet vertical flow for the entire Home page below hero */
+.home-seamless-sheet {
+  background:
+    radial-gradient(ellipse 70% 35% at 92% 28%, rgba(110, 31, 46, 0.08) 0%, rgba(110, 31, 46, 0) 70%),
+    radial-gradient(ellipse 65% 32% at 8% 64%, rgba(110, 31, 46, 0.09) 0%, rgba(110, 31, 46, 0) 70%),
+    linear-gradient(
+      180deg,
+      #edeef1 0%,
+      #f4f5f7 18%,
+      #fafafb 42%,
+      #f4f5f7 66%,
+      #e6e3e6 88%,
+      #d8d2d5 100%
+    );
+}
+
+.page-header-gradient {
+  background:
+    radial-gradient(ellipse 60% 110% at 8% 0%, rgba(110, 31, 46, 0.18) 0%, rgba(196, 186, 190, 0.15) 42%, rgba(255, 255, 255, 0) 76%),
+    linear-gradient(125deg, #d7dae0 0%, #e7e9ed 44%, #f5f6f7 80%, #ffffff 100%);
+}
